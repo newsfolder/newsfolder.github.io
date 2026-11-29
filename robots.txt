@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://newsfolder.github.io/dualkeybo-site/sitemap.xml
